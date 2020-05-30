@@ -1,5 +1,3 @@
-# Configuration Parameters
-
 To adjust the configuration, define any of the following constants in your `wp-config.php` file.
 
 ### `WP_CACHE_KEY_SALT` (default: _not set_)
