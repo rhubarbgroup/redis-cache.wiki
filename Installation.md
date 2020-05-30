@@ -1,5 +1,3 @@
-# Installation
-
 For detailed installation instructions, please read the [standard installation procedure for WordPress plugins](http://codex.wordpress.org/Managing_Plugins#Installing_Plugins).
 
 1. Make sure [Redis is installed and running](http://redis.io/topics/quickstart).
