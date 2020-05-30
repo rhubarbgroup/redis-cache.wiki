@@ -1,5 +1,3 @@
-# WP CLI Commands
-
 To use the WP-CLI commands, make sure the plugin is activated:
 
 ```
