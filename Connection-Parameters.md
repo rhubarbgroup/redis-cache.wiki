@@ -1,4 +1,3 @@
-# Connection Parameters
 By default the object cache drop-in will connect to Redis over TCP at `127.0.0.1:6379` and select database `0`.
 
 To adjust the connection parameters, define any of the following constants in your `wp-config.php` file.
