@@ -1,5 +1,0 @@
-- [Installation](Installation)
-- [Connection Parameters](Connection-Parameters)
-- [Configuration Parameters](Configuration-Parameters)
-- [Replication & Clustering](Replication-&-Clustering)
-- [WP CLI Commands](WP-CLI-Commands)
