@@ -16,7 +16,7 @@ This bash script is designed to help you to simulate all supported Redis environ
 
 Starts 3 Docker containers 1 MariaDB, 1 WordPress and X Redis instances. Only the WordPress container will be exposed to your [localhost on port 80](http://localhost:80). The WordPress credentials will be set to `wordpress`:`wordpress`.
 
-[More information about the connection modes](https://github.com/rhubarbgroup/redis-cache/wiki/Replication-&-Clustering)
+[More information about the connection modes](Replication-&-Clustering)
 
 ### Default usage: `start.sh`
 _(alias `-`, `simple`, `default`, `start`)_
