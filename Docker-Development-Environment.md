@@ -1,0 +1,58 @@
+Using Docker you can simulate any supported Redis environments.
+
+## Requirements
+* [Docker](https://www.docker.com/get-started)
+* Port 80 available to expose the WordPress installation
+
+## First Startup
+As Docker needs to download all container images and build them accordingly, the initial startup might take some time.
+
+After the WordPress container is ready and running it will take some seconds to finish its startup so be patient when trying to reach the WordPress installation on port 80.
+
+## Command Reference for start.sh:
+Usage `./docker/start.sh [type] [docker-params]`
+
+This bash script is designed to help you to simulate all supported Redis environments. It will setup all necessary containers for a specific configuration and configure the plugin using a PHP auto-prepend-file defining connection parameter constants.
+
+Starts 3 Docker containers 1 MariaDB, 1 WordPress and X Redis instances. Only the WordPress container will be exposed to your [localhost on port 80](http://localhost:80). The WordPress credentials will be set to `wordpress`:`wordpress`.
+
+[More information about the connection modes](https://github.com/rhubarbgroup/redis-cache/wiki/Replication-&-Clustering)
+
+### Default usage: `start.sh`
+_(alias `-`, `simple`, `default`, `start`)_
+
+Will start a single Redis container to simulate the simplest mode of operation.
+
+### Replication-Mode: `start.sh replication`
+_(alias: `repl`)_
+
+Starts 4 Redis containers - 1 master and 3 slaves in replication mode.
+
+### Seninel-Mode: `start.sh sentinel`
+_(alias: `sent`)_
+
+Starts 3 sentinel instances and 6 normal Redis containers: 1 master and 5 slaves (replication mode).
+
+### Sharding-Mode: `start.sh shard`
+_(alias: `sharding`)_
+
+Start in sharding mode (3 Redis instances)
+
+### Cluster-Mode: `start.sh cluster`
+_(alias: `clustering`)_
+
+Start in cluster mode (3 Redis instances)
+
+### Stopping: `start.sh down`
+_(alias: `down`)_
+
+Stop all containers (add `-v` to delete all persistent data and start clean next time)
+
+## Mounting Points
+The whole plugin folder will be mounted to `/` in the WordPress container so you can change the code on the fly. Keep in mind that changes to `object-cache.php` will only be applied to the plugin itself. In this case you need to disable the caching and activate it again to refresh WordPress' copy of that file.
+
+## Auto-Prepend-File `/docker/apf.php`
+The auto-prepend-file will be located under `/docker/apf.php` and is created using `/docker/apf-template.php`. You may adjust your connection parameters using that file. Keep in mind that `start.sh` will replace all items that are necessary to connect to the specified environment on consecutive execution.
+
+## Other useful commands
+- `docker-compose exec wordpress bash` to enter the WordPress container's bash shell
