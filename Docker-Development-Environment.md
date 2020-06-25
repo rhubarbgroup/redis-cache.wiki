@@ -56,3 +56,6 @@ The auto-prepend-file will be located under `/docker/apf.php` and is created usi
 
 ## Other useful commands
 - `docker-compose exec wordpress bash` to enter the WordPress container's bash shell
+- `docker-compose exec redis-master redis-cli` open Redis-CLI on the master instance
+- `docker-compose exec --index=2 redis-slave redis-cli` open Redis-CLI on the second Redis slave instance
+- `docker-compose exec --index=1 redis-sentinel redis-cli -p 26379` open Redis-CLI on the first Redis sentinel instance
