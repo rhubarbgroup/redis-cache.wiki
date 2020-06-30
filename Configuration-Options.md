@@ -2,7 +2,9 @@ To adjust the configuration, define any of the following constants in your `wp-c
 
 ### `WP_REDIS_PREFIX` (default: _not set_)
 
-_Previously known as `WP_CACHE_KEY_SALT` in Version 1._ Set the prefix for all cache keys. Useful in setups where multiple installs share a common `wp-config.php` or `$table_prefix` to guarantee uniqueness of cache keys.
+Set the prefix for all cache keys. Useful in setups where multiple installs share a common `wp-config.php` or `$table_prefix` to guarantee uniqueness of cache keys.
+
+_Previously known as `WP_CACHE_KEY_SALT` in Version 1._ 
 
 ### `WP_REDIS_SELECTIVE_FLUSH` (default: _not set_)
 
