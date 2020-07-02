@@ -3,4 +3,4 @@
 - [Configuration Options](Configuration-Options)
 - [Replication & Clustering](Replication-&-Clustering)
 - [WP CLI Commands](WP-CLI-Commands)
-- [Development w/ Docker](Docker-Development-Environment)
+- [Development w/ Docker](Docker-Development)
