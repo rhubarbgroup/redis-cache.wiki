@@ -28,7 +28,9 @@ Accepts a numeric value that is used to automatically select a logical database 
 
 ### `WP_REDIS_PASSWORD` (default: _not set_)
 
-Accepts a value used to authenticate with a Redis server protected by password with the `AUTH` command. To use Redis 6's ACL, set this to a `['username', 'password']` array.
+Accepts a value used to authenticate with a Redis server protected by password with the `AUTH` command.
+
+To use Redis 6's ACL, set this to a `['username', 'password']` array (_requires PhpRedis 5.3+_).
 
 ### `WP_REDIS_TIMEOUT` (default: `5`)
 
