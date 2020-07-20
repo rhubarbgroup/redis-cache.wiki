@@ -2,9 +2,9 @@ To adjust the configuration, define any of the following constants in your `wp-c
 
 ### `WP_REDIS_CLIENT` (default: _not set_)
 
-Specify the client to use. `predis` is [no longer supported](https://github.com/nrk/predis/issues/587) and should not be used. 
+Specifies the client used to communicate with Redis. Supports `phpredis`, `credis`, `predis` and `hhvm`.
 
-Can be set to: `credis`, `hhvm`, `phpredis`, `predis`
+`predis` is [no longer supported](https://github.com/nrk/predis/issues/587) and should not be used.
 
 ### `WP_REDIS_PREFIX` (default: _not set_)
 
