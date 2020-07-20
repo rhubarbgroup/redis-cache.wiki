@@ -79,3 +79,7 @@ Set to `true` to disable banners and admin notices that promote [Redis Cache Pro
 ### `WP_REDIS_DISABLE_COMMENT` (default: _not set_)
 
 Set to `true` to disable the HTML footer comment and it's optional debugging information when `WP_DEBUG` is enabled.
+
+### `WP_REDIS_DISABLE_METRICS` (default: false)
+
+Set to true to disable collection of metrics
