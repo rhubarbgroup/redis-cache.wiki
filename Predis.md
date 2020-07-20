@@ -8,7 +8,7 @@ It is highly recommended to migrate to either [PhpRedis](https://github.com/phpr
 
 ## How to migrate
 
-Not all hosting providers and servers come with PhpRedis out of the box, but if the extension is available, use it. It's the fastest.
+Not all hosting providers and servers come with PhpRedis extension out of the box, so you might have to install it, or ask your hosting provider to do it for you.
 
 ```php
 define( 'WP_REDIS_CLIENT', 'phpredis' );
