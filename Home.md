@@ -10,12 +10,12 @@
 This config is a good starting point.
 
 ```php
-define( 'WP_REDIS_HOST, '127.0.0.1' );
-define( 'WP_REDIS_PORT, 6379 );
-define( 'WP_REDIS_DATABASE, 0 );
+define( 'WP_REDIS_HOST', '127.0.0.1' );
+define( 'WP_REDIS_PORT', 6379 );
+define( 'WP_REDIS_DATABASE', 0 );
 define( 'WP_REDIS_PASSWORD', 'secret' );
-define( 'WP_REDIS_TIMEOUT, 1 );
-define( 'WP_REDIS_READ_TIMEOUT, 1 );
+define( 'WP_REDIS_TIMEOUT', 1 );
+define( 'WP_REDIS_READ_TIMEOUT', 1 );
 
 // supported clients: `phpredis`, `credis`, `predis` and `hhvm`.
 // define( 'WP_REDIS_CLIENT', 'phpredis' );
