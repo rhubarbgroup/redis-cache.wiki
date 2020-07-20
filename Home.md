@@ -5,9 +5,9 @@
 - [WP CLI Commands](WP-CLI-Commands)
 - [Development w/ Docker](Docker-Development)
 
-## Configuration
+## Configuration Example
 
-This config is a good starting point.
+This config is a good, explicit starting point.
 
 ```php
 define( 'WP_REDIS_HOST', '127.0.0.1' );
@@ -20,14 +20,11 @@ define( 'WP_REDIS_READ_TIMEOUT', 1 );
 // supported clients: `phpredis`, `credis`, `predis` and `hhvm`.
 // define( 'WP_REDIS_CLIENT', 'phpredis' );
 
-// prefix all keys
-// define( 'WP_REDIS_PREFIX', 'my-site-name' );
-
-// only cache keys for 7 days
+// automatically delete cache keys after 7 days
 // define( 'WP_REDIS_MAXTTL', 60 * 60 * 24 * 7 );
 
-// bypass the object cache
+// bypass the object cache, useful for debugging
 // define( 'WP_REDIS_DISABLED', true );
 ```
 
-For more options, please consult the [Connection Parameters](Connection-Parameters) and [Configuration Options](Configuration-Options).
+For more options, consult the [Connection Parameters](Connection-Parameters) and [Configuration Options](Configuration-Options).
