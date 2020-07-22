@@ -80,6 +80,6 @@ Set to `true` to disable banners and admin notices that promote [Redis Cache Pro
 
 Set to `true` to disable the HTML footer comment and it's optional debugging information when `WP_DEBUG` is enabled.
 
-### `WP_REDIS_DISABLE_METRICS` (default: false)
+### `WP_REDIS_DISABLE_METRICS` (default: _false_)
 
 Set to `true` to disable collection of object cache metrics, such as hit rate total calls. _This is not related to telemetry._
