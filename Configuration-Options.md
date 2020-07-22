@@ -82,4 +82,4 @@ Set to `true` to disable the HTML footer comment and it's optional debugging inf
 
 ### `WP_REDIS_DISABLE_METRICS` (default: false)
 
-Set to true to disable collection of metrics
+Set to `true` to disable collection of object cache metrics, such as hit rate total calls. _This is not related to telemetry._
