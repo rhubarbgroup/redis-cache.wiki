@@ -10,7 +10,7 @@ As Docker needs to download all container images and build them accordingly, the
 After the WordPress container is ready and running it will take some seconds to finish its startup so be patient when trying to reach the WordPress installation on port 80.
 
 ## Command Reference for start.sh:
-Usage `./docker/start.sh [type] [docker-params]`
+Usage `./docker/start.sh [tags] [type] [docker-params]`
 
 This bash script is designed to help you to simulate all supported Redis environments. It will setup all necessary containers for a specific configuration and configure the plugin using a PHP auto-prepend-file defining connection parameter constants.
 
@@ -18,35 +18,50 @@ Starts 3 Docker containers 1 MariaDB, 1 WordPress and X Redis instances. Only th
 
 [More information about the connection modes](Replication-&-Clustering)
 
+### Flags:
+* `-c|--client` Defines the client to use
+
 ### Default usage: `start.sh`
-_(alias `-`, `simple`, `default`, `start`)_
+_(type alias`-`, `simple`, `default`, `start`)_
 
 Will start a single Redis container to simulate the simplest mode of operation.
 
+Default client if no `-c|--client` flag is given: `phpredis`
+
 ### Replication-Mode: `start.sh replication`
-_(alias: `repl`)_
+_(type alias: `repl`)_
 
 Starts 4 Redis containers - 1 master and 3 slaves in replication mode.
 
+Default client if no `-c|--client` flag is given: `phpredis`
+
 ### Seninel-Mode: `start.sh sentinel`
-_(alias: `sent`)_
+_(type alias: `sent`)_
 
 Starts 3 sentinel instances and 6 normal Redis containers: 1 master and 5 slaves (replication mode).
 
+Default client if no `-c|--client` flag is given: `predis`
+
 ### Sharding-Mode: `start.sh shard`
-_(alias: `sharding`)_
+_(type alias: `sharding`)_
 
 Start in sharding mode (3 Redis instances)
 
+Default client if no `-c|--client` flag is given: `predis`
+
 ### Cluster-Mode: `start.sh cluster`
-_(alias: `clustering`)_
+_(type alias: `clustering`)_
 
 Start in cluster mode (3 Redis instances)
 
+Default client if no `-c|--client` flag is given: `predis`
+
 ### Stopping: `start.sh down`
-_(alias: `down`)_
+_(type alias: `down`)_
 
 Stop all containers (add `-v` to delete all persistent data and start clean next time)
+
+Resets the client to `phpredis` if no `-c|--client` flag is given.
 
 ## Mounting Points
 The whole plugin folder will be mounted to `/` in the WordPress container so you can change the code on the fly. Keep in mind that changes to `object-cache.php` will only be applied to the plugin itself. In this case you need to disable the caching and activate it again to refresh WordPress' copy of that file.
