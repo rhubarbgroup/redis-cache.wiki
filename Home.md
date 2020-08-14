@@ -4,7 +4,6 @@
 - [Replication & Clustering](Replication-&-Clustering)
 - [WP CLI Commands](WP-CLI-Commands)
 - [Development w/ Docker](Docker-Development)
-- [Migrating away from Predis](Predis)
 
 ## Configuration Example
 
