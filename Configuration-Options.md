@@ -4,8 +4,6 @@ To adjust the configuration, define any of the following constants in your `wp-c
 
 Specifies the client used to communicate with Redis. Supports `phpredis`, `credis`, `predis` and `hhvm`.
 
-`predis` is [no longer supported](https://github.com/nrk/predis/issues/587) and should not be used.
-
 ### `WP_REDIS_PREFIX` (default: _not set_)
 
 Set the prefix for all cache keys. Useful in setups where multiple installs share a common `wp-config.php` or `$table_prefix` to guarantee uniqueness of cache keys.
