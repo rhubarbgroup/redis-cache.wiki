@@ -12,7 +12,7 @@ _Previously known in version 1.x as `WP_CACHE_KEY_SALT`._
 
 ### `WP_REDIS_SELECTIVE_FLUSH` (default: _not set_)
 
-If set to `true`, flushing the cache will only delete keys that are prefixed with `WP_CACHE_KEY_SALT` (instead of emptying the entire Redis database). The selective flush is an atomic `O(n)` operation.
+If set to `true`, flushing the cache will only delete keys that are prefixed with `WP_REDIS_PREFIX` (instead of emptying the entire Redis database). The selective flush is an atomic `O(n)` operation.
 
 ### `WP_REDIS_MAXTTL` (default: _not set_)
 
