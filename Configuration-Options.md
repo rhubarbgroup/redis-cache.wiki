@@ -18,7 +18,7 @@ If set to `true`, flushing the cache will only delete keys that are prefixed wit
 
 Set maximum time-to-live (in seconds) for cache keys with an expiration time of `0`.
 
-### `WP_REDIS_METRICS_MAX_TIME` (default: 3600)
+### `WP_REDIS_METRICS_MAX_TIME` (default: `3600`)
 
 Set maximum timeframe (in seconds) to collect metrics. **Increase with caution!**
 
