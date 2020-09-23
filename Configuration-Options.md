@@ -18,6 +18,10 @@ If set to `true`, flushing the cache will only delete keys that are prefixed wit
 
 Set maximum time-to-live (in seconds) for cache keys with an expiration time of `0`.
 
+### `WP_REDIS_METRICS_MAX_TIME` (default: 3600)
+
+Set maximum timeframe (in seconds) to collect metrics. **Increase with caution!**
+
 ### `WP_REDIS_GLOBAL_GROUPS` (default: _see below_)
 
 Set the list of network-wide cache groups that should not be prefixed with the blog-id _(Multisite only)_.
