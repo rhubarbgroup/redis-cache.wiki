@@ -2,6 +2,32 @@ By default the object cache drop-in will connect to Redis over TCP at `127.0.0.1
 
 To adjust the connection parameters, define any of the following constants in your `wp-config.php` file.
 
+## Configuration Example
+
+This config is a good, explicit starting point.
+
+```php
+define( 'WP_REDIS_HOST', '127.0.0.1' );
+define( 'WP_REDIS_PORT', 6379 );
+// define( 'WP_REDIS_PASSWORD', 'secret' );
+define( 'WP_REDIS_TIMEOUT', 1 );
+define( 'WP_REDIS_READ_TIMEOUT', 1 );
+
+// change the database for each site to avoid cache collisions
+define( 'WP_REDIS_DATABASE', 0 );
+
+// supported clients: `phpredis`, `credis`, `predis` and `hhvm`.
+// define( 'WP_REDIS_CLIENT', 'phpredis' );
+
+// automatically delete cache keys after 7 days
+// define( 'WP_REDIS_MAXTTL', 60 * 60 * 24 * 7 );
+
+// bypass the object cache, useful for debugging
+// define( 'WP_REDIS_DISABLED', true );
+```
+
+## Configuration Constants
+
 ### `WP_REDIS_SCHEME` (default: `tcp`)
 
 Specifies the protocol used to communicate with an instance of Redis. Internally the client uses the connection class associated to the specified connection scheme. Supports `tcp` (TCP/IP), `unix` (UNIX domain sockets), `tls` (transport layer security) or `http` (HTTP protocol through Webdis).
