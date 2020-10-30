@@ -20,7 +20,7 @@ define( 'WP_REDIS_READ_TIMEOUT', 1 );
 // change the database for each site to avoid cache collisions
 define( 'WP_REDIS_DATABASE', 0 );
 
-// supported clients: `phpredis`, `credis`, `predis` and `hhvm`.
+// supported clients: `phpredis`, `credis`, `predis` and `hhvm`
 // define( 'WP_REDIS_CLIENT', 'phpredis' );
 
 // automatically delete cache keys after 7 days
