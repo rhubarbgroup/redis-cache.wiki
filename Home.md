@@ -4,6 +4,7 @@
 - [Hooks & Actions](Hooks-&-Actions)
 - [Replication & Clustering](Replication-&-Clustering)
 - [WP CLI Commands](WP-CLI-Commands)
+- [Troubleshooting](Troubleshooting)
 - [Development w/ Docker](Docker-Development)
 
 ## Configuration Example
