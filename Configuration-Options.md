@@ -1,18 +1,10 @@
 To adjust the configuration, define any of the following constants in your `wp-config.php` file.
 
+_Note:_ See also [connection settings](../Connection-Parameters).
+
 ### `WP_REDIS_CLIENT` (default: _not set_)
 
 Specifies the client used to communicate with Redis. Supports `phpredis`, `credis`, `predis` and `hhvm`.
-
-### `WP_REDIS_PREFIX` (default: _not set_)
-
-Set the prefix for all cache keys. Useful in setups where multiple installs share a common `wp-config.php` or `$table_prefix` to guarantee uniqueness of cache keys.
-
-_Previously known in version 1.x as `WP_CACHE_KEY_SALT`._ 
-
-### `WP_REDIS_SCHEME` (default: _not set_)
-
-Change the redis schema. Like change it to use Unix sockets by setting the value to `unix`. See also `WP_REDIS_SCHEME`.
 
 ### `WP_REDIS_PATH` (default: _not set_)
 
