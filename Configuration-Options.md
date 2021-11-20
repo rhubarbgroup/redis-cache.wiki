@@ -1,6 +1,6 @@
 To adjust the configuration, define any of the following constants in your `wp-config.php` file.
 
-_Note:_ See also [connection settings](../Connection-Parameters).
+_Note:_ See also [connection settings](Connection-Parameters).
 
 ### `WP_REDIS_CLIENT` (default: _not set_)
 
