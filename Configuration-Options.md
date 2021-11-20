@@ -10,6 +10,14 @@ Set the prefix for all cache keys. Useful in setups where multiple installs shar
 
 _Previously known in version 1.x as `WP_CACHE_KEY_SALT`._ 
 
+### `WP_REDIS_SCHEME` (default: _not set_)
+
+Change the redis schema. Like change it to use Unix sockets by setting the value to `unix`. See also `WP_REDIS_SCHEME`.
+
+### `WP_REDIS_PATH` (default: _not set_)
+
+Socket file (`.sock`) path location on disk. For example: `/var/run/redis/redis-server.sock`.
+
 ### `WP_REDIS_SELECTIVE_FLUSH` (default: _not set_)
 
 If set to `true`, flushing the cache will only delete keys that are prefixed with `WP_REDIS_PREFIX` (instead of emptying the entire Redis database). The selective flush is an atomic `O(n)` operation.
