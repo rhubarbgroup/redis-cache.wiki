@@ -81,7 +81,7 @@ Set to `true` to enable the [igbinary](https://github.com/igbinary/igbinary) ser
 
 ### `WP_REDIS_DISABLE_BANNERS` (default: _not set_)
 
-Set to `true` to disable banners and admin notices that promote [Redis Cache Pro](https://wprediscache.com/). Does not affect the settings screen.
+Set to `true` to disable banners and admin notices that promote [Object Cache Pro](https://objectcache.pro). Does not affect the settings screen.
 
 ### `WP_REDIS_DISABLE_COMMENT` (default: _not set_)
 
