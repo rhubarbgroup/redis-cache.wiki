@@ -4,7 +4,12 @@ _Note:_ See also [connection settings](Connection-Parameters).
 
 ### `WP_REDIS_CLIENT` (default: _not set_)
 
-Specifies the client used to communicate with Redis. Supports `phpredis`, `credis`, `predis` and `hhvm`.
+Specifies the client used to communicate with Redis. Supports: 
+- `phpredis`
+- `credis`
+- `predis`
+- `relay`
+- `hhvm`
 
 ### `WP_REDIS_PATH` (default: _not set_)
 
