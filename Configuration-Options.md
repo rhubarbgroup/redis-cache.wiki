@@ -6,10 +6,8 @@ _Note:_ See also [connection settings](Connection-Parameters).
 
 Specifies the client used to communicate with Redis. Supports: 
 - `phpredis`
-- `credis`
 - `predis`
-- `relay`
-- `hhvm`
+- `relay` ([relay.so](https://relay.so))
 
 ### `WP_REDIS_PATH` (default: _not set_)
 
