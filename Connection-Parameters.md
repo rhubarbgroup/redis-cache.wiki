@@ -14,6 +14,7 @@ define( 'WP_REDIS_TIMEOUT', 1 );
 define( 'WP_REDIS_READ_TIMEOUT', 1 );
 
 // change the database for each site to avoid cache collisions
+// values 0-15 are valid in a default redis config.
 define( 'WP_REDIS_DATABASE', 0 );
 
 // supported clients: `phpredis`, `credis`, `predis` and `hhvm`
@@ -47,6 +48,8 @@ Path of the UNIX domain socket file used when connecting to Redis using UNIX dom
 ### `WP_REDIS_DATABASE` (default: `0`)
 
 Accepts a numeric value that is used to automatically select a logical database with the `SELECT` command.
+Values 0-15 are valid in most default redis configurations.
+Change valid values and find more info in comments under "databases" parameter in `redis.conf`.
 
 ### `WP_REDIS_PASSWORD` (default: _not set_)
 
