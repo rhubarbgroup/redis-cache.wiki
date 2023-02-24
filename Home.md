@@ -31,4 +31,6 @@ define( 'WP_REDIS_DATABASE', 0 );
 // define( 'WP_REDIS_DISABLED', true );
 ```
 
+These instructions must appear before the `require_once(ABSPATH . 'wp-settings.php');`, in the wp-config.php file, otherwise they won't be taken into account.
+
 For more options, consult the [Connection Parameters](Connection-Parameters) and [Configuration Options](Configuration-Options).
